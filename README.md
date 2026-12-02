@@ -27,6 +27,8 @@ console.log(hello("world"));
 
 ## 開発
 
+テストの実行には Node.js 18.1 以降が必要です。
+
 ```sh
 npm i
 npm run watch &
