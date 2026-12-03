@@ -47,7 +47,8 @@
 		"ex2": "node examples/ex2.mjs",
 		"pack": "npm run format && npm run build && npm pack && mv *.tgz ../",
 		"format": "oxfmt",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.7",
